@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins&display=swap");
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+body {
+  background-color: #ffffff;
+  font-family: "Open Sans", sans-serif;
+  color: #000000;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.container {
+  width: 500px;
+  margin: 30px auto;
+}
+
+.card {
+  background: hsl(255, 9%, 91%);
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #6380ff;
+  box-shadow: 0 0 10px rgba(228, 6, 0, 0.2);
+  text-align: center;
+}
+
+h1, h2 {
+  font-family: "Helvetica", sans-serif;
+  color: #6380ff;
+  line-height: 1.2;
+}
+
+h1 { font-size: 26px; }
+h2 { font-size: 20px; }
+
+.card img {
+  border-radius: 50%;
+  border: 3px solid #6380ff;
+}
+
+a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul > li {
+  display: inline-block;
+  padding: 0 20px;
+}
+
+ul i {
+  font-size: 30px;
+  color: #0b34ff;
+}
+
+ul i:hover {
+  color: #E10600;
+}
+
+
+.btn {
+  display: inline-block;
+  background-color: #6380ff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-family: "Helvetica", sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #E10600;
+}
